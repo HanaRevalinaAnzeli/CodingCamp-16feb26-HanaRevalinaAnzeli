@@ -1,0 +1,128 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    height:100vh;
+    background:linear-gradient(135deg,#08142b,#0b1f3f);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+.container{
+    width:650px;
+    background:#3c4353;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 10px 30px rgba(32, 31, 31, 0.4);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#d7e1ff;
+}
+
+.input-group{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.input-group input{
+    background:#08142b;
+    border:1px solid #2c3b6e;
+    color:white;
+    padding:10px;
+    border-radius:6px;
+    outline:none;
+}
+
+#taskInput{
+   background: #111c3f;
+  color: #ffffff;
+  border: 1px solid #7d8cff;
+  flex: 0.7;
+}
+#dateInput{ 
+  background: #111c3f;
+  color: #ffffff;
+  border: 1px solid #7d8cff;
+  flex: 0.7;
+}
+
+.add-btn{
+    background:#7d8cff;
+    border:none;
+    color:white;
+    font-size:18px;
+    padding:10px 15px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.actions-top{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:15px;
+}
+
+.btn{
+    background:#2d3548;
+    border:none;
+    color:#cbd5ff;
+    padding:8px 14px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.delete-all{
+    background:#8a8cff;
+    color:white;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:#08142b;
+    border-radius:8px;
+    overflow:hidden;
+}
+
+th, td{
+    padding:12px;
+    text-align:center;
+    font-size:14px;
+}
+
+th{
+    color:#9fb4ff;
+}
+
+tbody tr{
+    border-top:1px solid #1c2b5a;
+}
+
+.empty{
+    color:#8ea0d6;
+    padding:20px;
+}
+
+.action-btn{
+    background:#ff6b6b;
+    border:none;
+    color:white;
+    padding:5px 10px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.done{
+    text-decoration:line-through;
+    color:#8ea0d6;
+}
